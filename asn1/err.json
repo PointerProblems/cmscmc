@@ -1,0 +1,5349 @@
+[{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn1_tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "Asn1Tag redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 17,
+	"startColumn": 6,
+	"endLineNumber": 17,
+	"endColumn": 13,
+	"relatedInformation": [
+		{
+			"startLineNumber": 38,
+			"startColumn": 6,
+			"endLineNumber": 38,
+			"endColumn": 13,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 5,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn1_tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "NewAsn1Tag redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 57,
+	"startColumn": 6,
+	"endLineNumber": 57,
+	"endColumn": 16,
+	"relatedInformation": [
+		{
+			"startLineNumber": 44,
+			"startColumn": 6,
+			"endLineNumber": 44,
+			"endColumn": 16,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 5,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "MaxCERSegmentSize redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 9,
+	"startColumn": 7,
+	"endLineNumber": 9,
+	"endColumn": 24,
+	"relatedInformation": [
+		{
+			"startLineNumber": 10,
+			"startColumn": 7,
+			"endLineNumber": 10,
+			"endColumn": 24,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "decodeLength redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 189,
+	"startColumn": 6,
+	"endLineNumber": 189,
+	"endColumn": 18,
+	"relatedInformation": [
+		{
+			"startLineNumber": 681,
+			"startColumn": 6,
+			"endLineNumber": 681,
+			"endColumn": 18,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: PrimitiveBitStringTag",
+	"source": "compiler",
+	"startLineNumber": 42,
+	"startColumn": 9,
+	"endLineNumber": 42,
+	"endColumn": 30,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: PrimitiveBitStringTag",
+	"source": "compiler",
+	"startLineNumber": 74,
+	"startColumn": 9,
+	"endLineNumber": 74,
+	"endColumn": 30,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UnusedVar",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UnusedVar"
+		}
+	},
+	"severity": 8,
+	"message": "declared and not used: indefinite",
+	"source": "compiler",
+	"startLineNumber": 79,
+	"startColumn": 75,
+	"endLineNumber": 79,
+	"endColumn": 85,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: Slice",
+	"source": "compiler",
+	"startLineNumber": 100,
+	"startColumn": 17,
+	"endLineNumber": 100,
+	"endColumn": 22,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: PrimitiveBitStringTag",
+	"source": "compiler",
+	"startLineNumber": 123,
+	"startColumn": 9,
+	"endLineNumber": 123,
+	"endColumn": 30,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: SeekEndOfContents",
+	"source": "compiler",
+	"startLineNumber": 151,
+	"startColumn": 12,
+	"endLineNumber": 151,
+	"endColumn": 29,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: Slice",
+	"source": "compiler",
+	"startLineNumber": 162,
+	"startColumn": 11,
+	"endLineNumber": 162,
+	"endColumn": 16,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: ReadTagAndLength",
+	"source": "compiler",
+	"startLineNumber": 188,
+	"startColumn": 25,
+	"endLineNumber": 188,
+	"endColumn": 41,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: Slice",
+	"source": "compiler",
+	"startLineNumber": 227,
+	"startColumn": 18,
+	"endLineNumber": 227,
+	"endColumn": 23,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: ReadTagAndLength",
+	"source": "compiler",
+	"startLineNumber": 343,
+	"startColumn": 29,
+	"endLineNumber": 343,
+	"endColumn": 45,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: PrimitiveBitStringTag",
+	"source": "compiler",
+	"startLineNumber": 348,
+	"startColumn": 17,
+	"endLineNumber": 348,
+	"endColumn": 38,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: Slice",
+	"source": "compiler",
+	"startLineNumber": 363,
+	"startColumn": 12,
+	"endLineNumber": 363,
+	"endColumn": 17,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: EndOfContentsTag",
+	"source": "compiler",
+	"startLineNumber": 381,
+	"startColumn": 24,
+	"endLineNumber": 381,
+	"endColumn": 40,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: ValidateEndOfContents",
+	"source": "compiler",
+	"startLineNumber": 382,
+	"startColumn": 15,
+	"endLineNumber": 382,
+	"endColumn": 36,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: ConstructedBitStringTag",
+	"source": "compiler",
+	"startLineNumber": 387,
+	"startColumn": 24,
+	"endLineNumber": 387,
+	"endColumn": 47,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_bit_string.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: Slice",
+	"source": "compiler",
+	"startLineNumber": 409,
+	"startColumn": 13,
+	"endLineNumber": 409,
+	"endColumn": 18,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_named_bit_list.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "WrongAssignCount",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "WrongAssignCount"
+		}
+	},
+	"severity": 8,
+	"message": "assignment mismatch: 2 variables but TryReadBitString returns 5 values",
+	"source": "compiler",
+	"startLineNumber": 22,
+	"startColumn": 13,
+	"endLineNumber": 22,
+	"endColumn": 94,
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_named_bit_list.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "WrongArgCount",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "WrongArgCount"
+		}
+	},
+	"severity": 8,
+	"message": "too many arguments in call to TryReadBitString\n\thave ([]byte, []byte, AsnEncodingRules, *int, *int, *int, *Asn1Tag)\n\twant ([]byte, []byte, AsnEncodingRules, *Asn1Tag)",
+	"source": "compiler",
+	"startLineNumber": 22,
+	"startColumn": 61,
+	"endLineNumber": 22,
+	"endColumn": 70,
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_named_bit_list.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "WrongAssignCount",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "WrongAssignCount"
+		}
+	},
+	"severity": 8,
+	"message": "assignment mismatch: 2 variables but TryReadBitString returns 5 values",
+	"source": "compiler",
+	"startLineNumber": 62,
+	"startColumn": 13,
+	"endLineNumber": 62,
+	"endColumn": 94,
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_named_bit_list.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "WrongArgCount",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "WrongArgCount"
+		}
+	},
+	"severity": 8,
+	"message": "too many arguments in call to TryReadBitString\n\thave ([]byte, []byte, AsnEncodingRules, *int, *int, *int, *Asn1Tag)\n\twant ([]byte, []byte, AsnEncodingRules, *Asn1Tag)",
+	"source": "compiler",
+	"startLineNumber": 62,
+	"startColumn": 61,
+	"endLineNumber": 62,
+	"endColumn": 70,
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_setof.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: GetSetOf",
+	"source": "compiler",
+	"startLineNumber": 8,
+	"startColumn": 9,
+	"endLineNumber": 8,
+	"endColumn": 17,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_setof_helper.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: GetSetOf",
+	"source": "compiler",
+	"startLineNumber": 5,
+	"startColumn": 9,
+	"endLineNumber": 5,
+	"endColumn": 17,
+	"modelVersionId": 1,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder_text.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field Class in struct literal of type Asn1Tag",
+	"source": "compiler",
+	"startLineNumber": 85,
+	"startColumn": 17,
+	"endLineNumber": 85,
+	"endColumn": 22,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_encoding_rules.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnEncodingRules redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 4,
+	"startColumn": 6,
+	"endLineNumber": 4,
+	"endColumn": 22,
+	"relatedInformation": [
+		{
+			"startLineNumber": 4,
+			"startColumn": 6,
+			"endLineNumber": 4,
+			"endColumn": 22,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/rules.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_encoding_rules.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnEncodingRulesBER redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 8,
+	"startColumn": 2,
+	"endLineNumber": 8,
+	"endColumn": 21,
+	"relatedInformation": [
+		{
+			"startLineNumber": 7,
+			"startColumn": 2,
+			"endLineNumber": 7,
+			"endColumn": 21,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/rules.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_encoding_rules.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnEncodingRulesCER redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 11,
+	"startColumn": 2,
+	"endLineNumber": 11,
+	"endColumn": 21,
+	"relatedInformation": [
+		{
+			"startLineNumber": 8,
+			"startColumn": 2,
+			"endLineNumber": 8,
+			"endColumn": 21,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/rules.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_encoding_rules.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnEncodingRulesDER redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 14,
+	"startColumn": 2,
+	"endLineNumber": 14,
+	"endColumn": 21,
+	"relatedInformation": [
+		{
+			"startLineNumber": 9,
+			"startColumn": 2,
+			"endLineNumber": 9,
+			"endColumn": 21,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/rules.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_reader_options.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnReaderOptions redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 5,
+	"startColumn": 6,
+	"endLineNumber": 5,
+	"endColumn": 22,
+	"relatedInformation": [
+		{
+			"startLineNumber": 15,
+			"startColumn": 6,
+			"endLineNumber": 15,
+			"endColumn": 22,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnValueReader redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 14,
+	"startColumn": 6,
+	"endLineNumber": 14,
+	"endColumn": 20,
+	"relatedInformation": [
+		{
+			"startLineNumber": 8,
+			"startColumn": 6,
+			"endLineNumber": 8,
+			"endColumn": 20,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "NewAsnValueReader redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 19,
+	"startColumn": 6,
+	"endLineNumber": 19,
+	"endColumn": 23,
+	"relatedInformation": [
+		{
+			"startLineNumber": 22,
+			"startColumn": 6,
+			"endLineNumber": 22,
+			"endColumn": 23,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "WrongResultCount",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "WrongResultCount"
+		}
+	},
+	"severity": 8,
+	"message": "too many return values\n\thave (Asn1Tag, int, error)\n\twant (Asn1Tag, error)",
+	"source": "compiler",
+	"startLineNumber": 37,
+	"startColumn": 9,
+	"endLineNumber": 37,
+	"endColumn": 30,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: TryReadPrimitiveOctetString",
+	"source": "compiler",
+	"startLineNumber": 146,
+	"startColumn": 26,
+	"endLineNumber": 146,
+	"endColumn": 53,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "MaxCERSegmentSize redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 10,
+	"startColumn": 7,
+	"endLineNumber": 10,
+	"endColumn": 24,
+	"relatedInformation": [
+		{
+			"startLineNumber": 9,
+			"startColumn": 7,
+			"endLineNumber": 9,
+			"endColumn": 24,
+			"message": "other declaration of MaxCERSegmentSize",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnWriter redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 14,
+	"startColumn": 6,
+	"endLineNumber": 14,
+	"endColumn": 15,
+	"relatedInformation": [
+		{
+			"startLineNumber": 12,
+			"startColumn": 6,
+			"endLineNumber": 12,
+			"endColumn": 15,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/writer.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "NewAsnWriter redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 27,
+	"startColumn": 6,
+	"endLineNumber": 27,
+	"endColumn": 18,
+	"relatedInformation": [
+		{
+			"startLineNumber": 36,
+			"startColumn": 6,
+			"endLineNumber": 36,
+			"endColumn": 18,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/writer.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "WrongAssignCount",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "WrongAssignCount"
+		}
+	},
+	"severity": 8,
+	"message": "assignment mismatch: 4 variables but decodeLength returns 3 values",
+	"source": "compiler",
+	"startLineNumber": 645,
+	"startColumn": 37,
+	"endLineNumber": 645,
+	"endColumn": 74,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "decodeLength redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 681,
+	"startColumn": 6,
+	"endLineNumber": 681,
+	"endColumn": 18,
+	"relatedInformation": [
+		{
+			"startLineNumber": 189,
+			"startColumn": 6,
+			"endLineNumber": 189,
+			"endColumn": 18,
+			"message": "other declaration of decodeLength",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_decoder.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer_setof.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: GetSetOf",
+	"source": "compiler",
+	"startLineNumber": 7,
+	"startColumn": 7,
+	"endLineNumber": 7,
+	"endColumn": 15,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer_setof.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.pushSetOf undefined (type *AsnWriter has no field or method pushSetOf, but does have method PushSetOf)",
+	"source": "compiler",
+	"startLineNumber": 19,
+	"startColumn": 11,
+	"endLineNumber": 19,
+	"endColumn": 20,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer_setof.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.PopSetOf already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:494:21",
+	"source": "compiler",
+	"startLineNumber": 23,
+	"startColumn": 21,
+	"endLineNumber": 23,
+	"endColumn": 29,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer_setof.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.popSetOf undefined (type *AsnWriter has no field or method popSetOf, but does have method PopSetOf)",
+	"source": "compiler",
+	"startLineNumber": 24,
+	"startColumn": 11,
+	"endLineNumber": 24,
+	"endColumn": 19,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer_text.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: GetUTF8String",
+	"source": "compiler",
+	"startLineNumber": 43,
+	"startColumn": 7,
+	"endLineNumber": 43,
+	"endColumn": 20,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer_text.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "UndeclaredName",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "UndeclaredName"
+		}
+	},
+	"severity": 8,
+	"message": "undefined: GetBMPString",
+	"source": "compiler",
+	"startLineNumber": 74,
+	"startColumn": 7,
+	"endLineNumber": 74,
+	"endColumn": 19,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_wrriter_sequence.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.pushSequence undefined (type *AsnWriter has no field or method pushSequence, but does have method PushSequence)",
+	"source": "compiler",
+	"startLineNumber": 17,
+	"startColumn": 11,
+	"endLineNumber": 17,
+	"endColumn": 23,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_wrriter_sequence.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.PopSequence already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:486:21",
+	"source": "compiler",
+	"startLineNumber": 21,
+	"startColumn": 21,
+	"endLineNumber": 21,
+	"endColumn": 32,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/asn_wrriter_sequence.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.popSequence undefined (type *AsnWriter has no field or method popSequence, but does have method PopSequence)",
+	"source": "compiler",
+	"startLineNumber": 22,
+	"startColumn": 11,
+	"endLineNumber": 22,
+	"endColumn": 22,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/rules.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnEncodingRules redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 4,
+	"startColumn": 6,
+	"endLineNumber": 4,
+	"endColumn": 22,
+	"relatedInformation": [
+		{
+			"startLineNumber": 4,
+			"startColumn": 6,
+			"endLineNumber": 4,
+			"endColumn": 22,
+			"message": "other declaration of AsnEncodingRules",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_encoding_rules.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/rules.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnEncodingRulesBER redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 7,
+	"startColumn": 2,
+	"endLineNumber": 7,
+	"endColumn": 21,
+	"relatedInformation": [
+		{
+			"startLineNumber": 8,
+			"startColumn": 2,
+			"endLineNumber": 8,
+			"endColumn": 21,
+			"message": "other declaration of AsnEncodingRulesBER",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_encoding_rules.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/rules.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnEncodingRulesCER redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 8,
+	"startColumn": 2,
+	"endLineNumber": 8,
+	"endColumn": 21,
+	"relatedInformation": [
+		{
+			"startLineNumber": 11,
+			"startColumn": 2,
+			"endLineNumber": 11,
+			"endColumn": 21,
+			"message": "other declaration of AsnEncodingRulesCER",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_encoding_rules.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/rules.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnEncodingRulesDER redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 9,
+	"startColumn": 2,
+	"endLineNumber": 9,
+	"endColumn": 21,
+	"relatedInformation": [
+		{
+			"startLineNumber": 14,
+			"startColumn": 2,
+			"endLineNumber": 14,
+			"endColumn": 21,
+			"message": "other declaration of AsnEncodingRulesDER",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_encoding_rules.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClass redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 8,
+	"startColumn": 6,
+	"endLineNumber": 8,
+	"endColumn": 14,
+	"relatedInformation": [
+		{
+			"startLineNumber": 5,
+			"startColumn": 6,
+			"endLineNumber": 5,
+			"endColumn": 14,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClassUniversal redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 11,
+	"startColumn": 2,
+	"endLineNumber": 11,
+	"endColumn": 19,
+	"relatedInformation": [
+		{
+			"startLineNumber": 8,
+			"startColumn": 2,
+			"endLineNumber": 8,
+			"endColumn": 19,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClassApplication redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 12,
+	"startColumn": 2,
+	"endLineNumber": 12,
+	"endColumn": 21,
+	"relatedInformation": [
+		{
+			"startLineNumber": 9,
+			"startColumn": 2,
+			"endLineNumber": 9,
+			"endColumn": 21,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClassContextSpecific redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 13,
+	"startColumn": 2,
+	"endLineNumber": 13,
+	"endColumn": 25,
+	"relatedInformation": [
+		{
+			"startLineNumber": 10,
+			"startColumn": 2,
+			"endLineNumber": 10,
+			"endColumn": 25,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClassPrivate redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 14,
+	"startColumn": 2,
+	"endLineNumber": 14,
+	"endColumn": 17,
+	"relatedInformation": [
+		{
+			"startLineNumber": 11,
+			"startColumn": 2,
+			"endLineNumber": 11,
+			"endColumn": 17,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumber redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 18,
+	"startColumn": 6,
+	"endLineNumber": 18,
+	"endColumn": 24,
+	"relatedInformation": [
+		{
+			"startLineNumber": 7,
+			"startColumn": 6,
+			"endLineNumber": 7,
+			"endColumn": 24,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberEndOfContents redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 21,
+	"startColumn": 2,
+	"endLineNumber": 21,
+	"endColumn": 33,
+	"relatedInformation": [
+		{
+			"startLineNumber": 10,
+			"startColumn": 2,
+			"endLineNumber": 10,
+			"endColumn": 33,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberBoolean redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 22,
+	"startColumn": 2,
+	"endLineNumber": 22,
+	"endColumn": 27,
+	"relatedInformation": [
+		{
+			"startLineNumber": 11,
+			"startColumn": 2,
+			"endLineNumber": 11,
+			"endColumn": 27,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberInteger redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 23,
+	"startColumn": 2,
+	"endLineNumber": 23,
+	"endColumn": 27,
+	"relatedInformation": [
+		{
+			"startLineNumber": 12,
+			"startColumn": 2,
+			"endLineNumber": 12,
+			"endColumn": 27,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberBitString redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 24,
+	"startColumn": 2,
+	"endLineNumber": 24,
+	"endColumn": 29,
+	"relatedInformation": [
+		{
+			"startLineNumber": 13,
+			"startColumn": 2,
+			"endLineNumber": 13,
+			"endColumn": 29,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberOctetString redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 25,
+	"startColumn": 2,
+	"endLineNumber": 25,
+	"endColumn": 31,
+	"relatedInformation": [
+		{
+			"startLineNumber": 14,
+			"startColumn": 2,
+			"endLineNumber": 14,
+			"endColumn": 31,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberNull redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 26,
+	"startColumn": 2,
+	"endLineNumber": 26,
+	"endColumn": 24,
+	"relatedInformation": [
+		{
+			"startLineNumber": 15,
+			"startColumn": 2,
+			"endLineNumber": 15,
+			"endColumn": 24,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberObjectIdentifier redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 27,
+	"startColumn": 2,
+	"endLineNumber": 27,
+	"endColumn": 36,
+	"relatedInformation": [
+		{
+			"startLineNumber": 16,
+			"startColumn": 2,
+			"endLineNumber": 16,
+			"endColumn": 36,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberEnumerated redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 28,
+	"startColumn": 2,
+	"endLineNumber": 28,
+	"endColumn": 30,
+	"relatedInformation": [
+		{
+			"startLineNumber": 21,
+			"startColumn": 2,
+			"endLineNumber": 21,
+			"endColumn": 30,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberUTF8String redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 29,
+	"startColumn": 2,
+	"endLineNumber": 29,
+	"endColumn": 30,
+	"relatedInformation": [
+		{
+			"startLineNumber": 23,
+			"startColumn": 2,
+			"endLineNumber": 23,
+			"endColumn": 30,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberSequence redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 30,
+	"startColumn": 2,
+	"endLineNumber": 30,
+	"endColumn": 28,
+	"relatedInformation": [
+		{
+			"startLineNumber": 27,
+			"startColumn": 2,
+			"endLineNumber": 27,
+			"endColumn": 28,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberSet redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 31,
+	"startColumn": 2,
+	"endLineNumber": 31,
+	"endColumn": 23,
+	"relatedInformation": [
+		{
+			"startLineNumber": 29,
+			"startColumn": 2,
+			"endLineNumber": 29,
+			"endColumn": 23,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberPrintableString redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 32,
+	"startColumn": 2,
+	"endLineNumber": 32,
+	"endColumn": 35,
+	"relatedInformation": [
+		{
+			"startLineNumber": 32,
+			"startColumn": 2,
+			"endLineNumber": 32,
+			"endColumn": 35,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberIA5String redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 33,
+	"startColumn": 2,
+	"endLineNumber": 33,
+	"endColumn": 29,
+	"relatedInformation": [
+		{
+			"startLineNumber": 36,
+			"startColumn": 2,
+			"endLineNumber": 36,
+			"endColumn": 29,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberBMPString redeclared in this block (see details)",
+	"source": "compiler",
+	"startLineNumber": 34,
+	"startColumn": 2,
+	"endLineNumber": 34,
+	"endColumn": 29,
+	"relatedInformation": [
+		{
+			"startLineNumber": 45,
+			"startColumn": 2,
+			"endLineNumber": 45,
+			"endColumn": 29,
+			"message": "",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "Asn1Tag redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 38,
+	"startColumn": 6,
+	"endLineNumber": 38,
+	"endColumn": 13,
+	"relatedInformation": [
+		{
+			"startLineNumber": 17,
+			"startColumn": 6,
+			"endLineNumber": 17,
+			"endColumn": 13,
+			"message": "other declaration of Asn1Tag",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn1_tag.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "NewAsn1Tag redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 44,
+	"startColumn": 6,
+	"endLineNumber": 44,
+	"endColumn": 16,
+	"relatedInformation": [
+		{
+			"startLineNumber": 57,
+			"startColumn": 6,
+			"endLineNumber": 57,
+			"endColumn": 16,
+			"message": "other declaration of NewAsn1Tag",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn1_tag.go"
+		}
+	],
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field Class in struct literal of type Asn1Tag",
+	"source": "compiler",
+	"startLineNumber": 48,
+	"startColumn": 17,
+	"endLineNumber": 48,
+	"endColumn": 22,
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field Value in struct literal of type Asn1Tag",
+	"source": "compiler",
+	"startLineNumber": 48,
+	"startColumn": 31,
+	"endLineNumber": 48,
+	"endColumn": 36,
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field Constructed in struct literal of type Asn1Tag",
+	"source": "compiler",
+	"startLineNumber": 48,
+	"startColumn": 45,
+	"endLineNumber": 48,
+	"endColumn": 56,
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field Class in struct literal of type Asn1Tag",
+	"source": "compiler",
+	"startLineNumber": 53,
+	"startColumn": 3,
+	"endLineNumber": 53,
+	"endColumn": 8,
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field Value in struct literal of type Asn1Tag",
+	"source": "compiler",
+	"startLineNumber": 54,
+	"startColumn": 3,
+	"endLineNumber": 54,
+	"endColumn": 8,
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field Constructed in struct literal of type Asn1Tag",
+	"source": "compiler",
+	"startLineNumber": 55,
+	"startColumn": 3,
+	"endLineNumber": 55,
+	"endColumn": 14,
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tag.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "t.Constructed undefined (type Asn1Tag has no field or method Constructed)",
+	"source": "compiler",
+	"startLineNumber": 60,
+	"startColumn": 4,
+	"endLineNumber": 60,
+	"endColumn": 15,
+	"modelVersionId": 6,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClass redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 5,
+	"startColumn": 6,
+	"endLineNumber": 5,
+	"endColumn": 14,
+	"relatedInformation": [
+		{
+			"startLineNumber": 8,
+			"startColumn": 6,
+			"endLineNumber": 8,
+			"endColumn": 14,
+			"message": "other declaration of TagClass",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClassUniversal redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 8,
+	"startColumn": 2,
+	"endLineNumber": 8,
+	"endColumn": 19,
+	"relatedInformation": [
+		{
+			"startLineNumber": 11,
+			"startColumn": 2,
+			"endLineNumber": 11,
+			"endColumn": 19,
+			"message": "other declaration of TagClassUniversal",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClassApplication redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 9,
+	"startColumn": 2,
+	"endLineNumber": 9,
+	"endColumn": 21,
+	"relatedInformation": [
+		{
+			"startLineNumber": 12,
+			"startColumn": 2,
+			"endLineNumber": 12,
+			"endColumn": 21,
+			"message": "other declaration of TagClassApplication",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClassContextSpecific redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 10,
+	"startColumn": 2,
+	"endLineNumber": 10,
+	"endColumn": 25,
+	"relatedInformation": [
+		{
+			"startLineNumber": 13,
+			"startColumn": 2,
+			"endLineNumber": 13,
+			"endColumn": 25,
+			"message": "other declaration of TagClassContextSpecific",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/tagclass.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "TagClassPrivate redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 11,
+	"startColumn": 2,
+	"endLineNumber": 11,
+	"endColumn": 17,
+	"relatedInformation": [
+		{
+			"startLineNumber": 14,
+			"startColumn": 2,
+			"endLineNumber": 14,
+			"endColumn": 17,
+			"message": "other declaration of TagClassPrivate",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumber redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 7,
+	"startColumn": 6,
+	"endLineNumber": 7,
+	"endColumn": 24,
+	"relatedInformation": [
+		{
+			"startLineNumber": 18,
+			"startColumn": 6,
+			"endLineNumber": 18,
+			"endColumn": 24,
+			"message": "other declaration of UniversalTagNumber",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberEndOfContents redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 10,
+	"startColumn": 2,
+	"endLineNumber": 10,
+	"endColumn": 33,
+	"relatedInformation": [
+		{
+			"startLineNumber": 21,
+			"startColumn": 2,
+			"endLineNumber": 21,
+			"endColumn": 33,
+			"message": "other declaration of UniversalTagNumberEndOfContents",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberBoolean redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 11,
+	"startColumn": 2,
+	"endLineNumber": 11,
+	"endColumn": 27,
+	"relatedInformation": [
+		{
+			"startLineNumber": 22,
+			"startColumn": 2,
+			"endLineNumber": 22,
+			"endColumn": 27,
+			"message": "other declaration of UniversalTagNumberBoolean",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberInteger redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 12,
+	"startColumn": 2,
+	"endLineNumber": 12,
+	"endColumn": 27,
+	"relatedInformation": [
+		{
+			"startLineNumber": 23,
+			"startColumn": 2,
+			"endLineNumber": 23,
+			"endColumn": 27,
+			"message": "other declaration of UniversalTagNumberInteger",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberBitString redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 13,
+	"startColumn": 2,
+	"endLineNumber": 13,
+	"endColumn": 29,
+	"relatedInformation": [
+		{
+			"startLineNumber": 24,
+			"startColumn": 2,
+			"endLineNumber": 24,
+			"endColumn": 29,
+			"message": "other declaration of UniversalTagNumberBitString",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberOctetString redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 14,
+	"startColumn": 2,
+	"endLineNumber": 14,
+	"endColumn": 31,
+	"relatedInformation": [
+		{
+			"startLineNumber": 25,
+			"startColumn": 2,
+			"endLineNumber": 25,
+			"endColumn": 31,
+			"message": "other declaration of UniversalTagNumberOctetString",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberNull redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 15,
+	"startColumn": 2,
+	"endLineNumber": 15,
+	"endColumn": 24,
+	"relatedInformation": [
+		{
+			"startLineNumber": 26,
+			"startColumn": 2,
+			"endLineNumber": 26,
+			"endColumn": 24,
+			"message": "other declaration of UniversalTagNumberNull",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberObjectIdentifier redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 16,
+	"startColumn": 2,
+	"endLineNumber": 16,
+	"endColumn": 36,
+	"relatedInformation": [
+		{
+			"startLineNumber": 27,
+			"startColumn": 2,
+			"endLineNumber": 27,
+			"endColumn": 36,
+			"message": "other declaration of UniversalTagNumberObjectIdentifier",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberEnumerated redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 21,
+	"startColumn": 2,
+	"endLineNumber": 21,
+	"endColumn": 30,
+	"relatedInformation": [
+		{
+			"startLineNumber": 28,
+			"startColumn": 2,
+			"endLineNumber": 28,
+			"endColumn": 30,
+			"message": "other declaration of UniversalTagNumberEnumerated",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberUTF8String redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 23,
+	"startColumn": 2,
+	"endLineNumber": 23,
+	"endColumn": 30,
+	"relatedInformation": [
+		{
+			"startLineNumber": 29,
+			"startColumn": 2,
+			"endLineNumber": 29,
+			"endColumn": 30,
+			"message": "other declaration of UniversalTagNumberUTF8String",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberSequence redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 27,
+	"startColumn": 2,
+	"endLineNumber": 27,
+	"endColumn": 28,
+	"relatedInformation": [
+		{
+			"startLineNumber": 30,
+			"startColumn": 2,
+			"endLineNumber": 30,
+			"endColumn": 28,
+			"message": "other declaration of UniversalTagNumberSequence",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberSet redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 29,
+	"startColumn": 2,
+	"endLineNumber": 29,
+	"endColumn": 23,
+	"relatedInformation": [
+		{
+			"startLineNumber": 31,
+			"startColumn": 2,
+			"endLineNumber": 31,
+			"endColumn": 23,
+			"message": "other declaration of UniversalTagNumberSet",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberPrintableString redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 32,
+	"startColumn": 2,
+	"endLineNumber": 32,
+	"endColumn": 35,
+	"relatedInformation": [
+		{
+			"startLineNumber": 32,
+			"startColumn": 2,
+			"endLineNumber": 32,
+			"endColumn": 35,
+			"message": "other declaration of UniversalTagNumberPrintableString",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberIA5String redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 36,
+	"startColumn": 2,
+	"endLineNumber": 36,
+	"endColumn": 29,
+	"relatedInformation": [
+		{
+			"startLineNumber": 33,
+			"startColumn": 2,
+			"endLineNumber": 33,
+			"endColumn": 29,
+			"message": "other declaration of UniversalTagNumberIA5String",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/universal_tag_number.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "UniversalTagNumberBMPString redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 45,
+	"startColumn": 2,
+	"endLineNumber": 45,
+	"endColumn": 29,
+	"relatedInformation": [
+		{
+			"startLineNumber": 34,
+			"startColumn": 2,
+			"endLineNumber": 34,
+			"endColumn": 29,
+			"message": "other declaration of UniversalTagNumberBMPString",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/tag.go"
+		}
+	],
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnValueReader redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 8,
+	"startColumn": 6,
+	"endLineNumber": 8,
+	"endColumn": 20,
+	"relatedInformation": [
+		{
+			"startLineNumber": 14,
+			"startColumn": 6,
+			"endLineNumber": 14,
+			"endColumn": 20,
+			"message": "other declaration of AsnValueReader",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_value_reader.go"
+		}
+	],
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnReaderOptions redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 15,
+	"startColumn": 6,
+	"endLineNumber": 15,
+	"endColumn": 22,
+	"relatedInformation": [
+		{
+			"startLineNumber": 5,
+			"startColumn": 6,
+			"endLineNumber": 5,
+			"endColumn": 22,
+			"message": "other declaration of AsnReaderOptions",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_reader_options.go"
+		}
+	],
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "NewAsnValueReader redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 22,
+	"startColumn": 6,
+	"endLineNumber": 22,
+	"endColumn": 23,
+	"relatedInformation": [
+		{
+			"startLineNumber": 19,
+			"startColumn": 6,
+			"endLineNumber": 19,
+			"endColumn": 23,
+			"message": "other declaration of NewAsnValueReader",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_value_reader.go"
+		}
+	],
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field data in struct literal of type AsnValueReader",
+	"source": "compiler",
+	"startLineNumber": 24,
+	"startColumn": 3,
+	"endLineNumber": 24,
+	"endColumn": 7,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field offset in struct literal of type AsnValueReader",
+	"source": "compiler",
+	"startLineNumber": 25,
+	"startColumn": 3,
+	"endLineNumber": 25,
+	"endColumn": 9,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field rules in struct literal of type AsnValueReader",
+	"source": "compiler",
+	"startLineNumber": 26,
+	"startColumn": 3,
+	"endLineNumber": 26,
+	"endColumn": 8,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingLitField",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingLitField"
+		}
+	},
+	"severity": 8,
+	"message": "unknown field opts in struct literal of type AsnValueReader",
+	"source": "compiler",
+	"startLineNumber": 27,
+	"startColumn": 3,
+	"endLineNumber": 27,
+	"endColumn": 7,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 32,
+	"startColumn": 11,
+	"endLineNumber": 32,
+	"endColumn": 17,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 32,
+	"startColumn": 27,
+	"endLineNumber": 32,
+	"endColumn": 31,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 36,
+	"startColumn": 7,
+	"endLineNumber": 36,
+	"endColumn": 13,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 36,
+	"startColumn": 23,
+	"endLineNumber": 36,
+	"endColumn": 27,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 39,
+	"startColumn": 15,
+	"endLineNumber": 39,
+	"endColumn": 19,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 39,
+	"startColumn": 25,
+	"endLineNumber": 39,
+	"endColumn": 31,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnValueReader.ReadEncodedValue already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_value_reader.go:60:26",
+	"source": "compiler",
+	"startLineNumber": 43,
+	"startColumn": 26,
+	"endLineNumber": 43,
+	"endColumn": 42,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 48,
+	"startColumn": 13,
+	"endLineNumber": 48,
+	"endColumn": 19,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 63,
+	"startColumn": 7,
+	"endLineNumber": 63,
+	"endColumn": 13,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 63,
+	"startColumn": 29,
+	"endLineNumber": 63,
+	"endColumn": 33,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 66,
+	"startColumn": 4,
+	"endLineNumber": 66,
+	"endColumn": 10,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 68,
+	"startColumn": 11,
+	"endLineNumber": 68,
+	"endColumn": 15,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 68,
+	"startColumn": 24,
+	"endLineNumber": 68,
+	"endColumn": 30,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 74,
+	"startColumn": 7,
+	"endLineNumber": 74,
+	"endColumn": 13,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 74,
+	"startColumn": 23,
+	"endLineNumber": 74,
+	"endColumn": 27,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 78,
+	"startColumn": 9,
+	"endLineNumber": 78,
+	"endColumn": 13,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 78,
+	"startColumn": 16,
+	"endLineNumber": 78,
+	"endColumn": 22,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 79,
+	"startColumn": 4,
+	"endLineNumber": 79,
+	"endColumn": 10,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 96,
+	"startColumn": 8,
+	"endLineNumber": 96,
+	"endColumn": 14,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 96,
+	"startColumn": 24,
+	"endLineNumber": 96,
+	"endColumn": 28,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 100,
+	"startColumn": 10,
+	"endLineNumber": 100,
+	"endColumn": 14,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 100,
+	"startColumn": 17,
+	"endLineNumber": 100,
+	"endColumn": 23,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 101,
+	"startColumn": 5,
+	"endLineNumber": 101,
+	"endColumn": 11,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.rules undefined (type *AsnValueReader has no field or method rules)",
+	"source": "compiler",
+	"startLineNumber": 121,
+	"startColumn": 7,
+	"endLineNumber": 121,
+	"endColumn": 12,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 129,
+	"startColumn": 7,
+	"endLineNumber": 129,
+	"endColumn": 13,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 129,
+	"startColumn": 23,
+	"endLineNumber": 129,
+	"endColumn": 27,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 133,
+	"startColumn": 9,
+	"endLineNumber": 133,
+	"endColumn": 13,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 133,
+	"startColumn": 16,
+	"endLineNumber": 133,
+	"endColumn": 22,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 134,
+	"startColumn": 4,
+	"endLineNumber": 134,
+	"endColumn": 10,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.rules undefined (type *AsnValueReader has no field or method rules)",
+	"source": "compiler",
+	"startLineNumber": 144,
+	"startColumn": 8,
+	"endLineNumber": 144,
+	"endColumn": 13,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 155,
+	"startColumn": 7,
+	"endLineNumber": 155,
+	"endColumn": 13,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 155,
+	"startColumn": 26,
+	"endLineNumber": 155,
+	"endColumn": 30,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 161,
+	"startColumn": 34,
+	"endLineNumber": 161,
+	"endColumn": 38,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 161,
+	"startColumn": 41,
+	"endLineNumber": 161,
+	"endColumn": 47,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 163,
+	"startColumn": 4,
+	"endLineNumber": 163,
+	"endColumn": 10,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.rules undefined (type *AsnValueReader has no field or method rules)",
+	"source": "compiler",
+	"startLineNumber": 166,
+	"startColumn": 7,
+	"endLineNumber": 166,
+	"endColumn": 12,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.data undefined (type *AsnValueReader has no field or method data)",
+	"source": "compiler",
+	"startLineNumber": 171,
+	"startColumn": 19,
+	"endLineNumber": 171,
+	"endColumn": 23,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "r.offset undefined (type *AsnValueReader has no field or method offset)",
+	"source": "compiler",
+	"startLineNumber": 171,
+	"startColumn": 26,
+	"endLineNumber": 171,
+	"endColumn": 32,
+	"modelVersionId": 15,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader_primitives.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"severity": 8,
+	"message": "'p' exponent requires hexadecimal mantissa",
+	"source": "go list",
+	"startLineNumber": 1,
+	"startColumn": 2,
+	"endLineNumber": 1,
+	"endColumn": 2,
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/value_reader_primitives.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"severity": 8,
+	"message": "'p' exponent requires hexadecimal mantissa",
+	"source": "syntax",
+	"startLineNumber": 1,
+	"startColumn": 2,
+	"endLineNumber": 1,
+	"endColumn": 2,
+	"modelVersionId": 3,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "AsnWriter redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 12,
+	"startColumn": 6,
+	"endLineNumber": 12,
+	"endColumn": 15,
+	"relatedInformation": [
+		{
+			"startLineNumber": 14,
+			"startColumn": 6,
+			"endLineNumber": 14,
+			"endColumn": 15,
+			"message": "other declaration of AsnWriter",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateDecl",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateDecl"
+		}
+	},
+	"severity": 8,
+	"message": "NewAsnWriter redeclared in this block",
+	"source": "compiler",
+	"startLineNumber": 36,
+	"startColumn": 6,
+	"endLineNumber": 36,
+	"endColumn": 18,
+	"relatedInformation": [
+		{
+			"startLineNumber": 27,
+			"startColumn": 6,
+			"endLineNumber": 27,
+			"endColumn": 18,
+			"message": "other declaration of NewAsnWriter",
+			"resource": "/F:/Data/Source/Repos/golang/cmscmc/asn1/asn_writer.go"
+		}
+	],
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "IncompatibleAssign",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "IncompatibleAssign"
+		}
+	},
+	"severity": 8,
+	"message": "cannot use []*writerFrame{…} (value of type []*writerFrame) as []stackFrame value in assignment",
+	"source": "compiler",
+	"startLineNumber": 42,
+	"startColumn": 12,
+	"endLineNumber": 42,
+	"endColumn": 49,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.RuleSet already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:51:21",
+	"source": "compiler",
+	"startLineNumber": 46,
+	"startColumn": 21,
+	"endLineNumber": 46,
+	"endColumn": 28,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.Reset already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:54:21",
+	"source": "compiler",
+	"startLineNumber": 48,
+	"startColumn": 21,
+	"endLineNumber": 48,
+	"endColumn": 26,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.stack[0].buf undefined (type stackFrame has no field or method buf)",
+	"source": "compiler",
+	"startLineNumber": 50,
+	"startColumn": 13,
+	"endLineNumber": 50,
+	"endColumn": 16,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.stack[0].elements undefined (type stackFrame has no field or method elements)",
+	"source": "compiler",
+	"startLineNumber": 51,
+	"startColumn": 13,
+	"endLineNumber": 51,
+	"endColumn": 21,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.GetEncodedLength already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:69:21",
+	"source": "compiler",
+	"startLineNumber": 54,
+	"startColumn": 21,
+	"endLineNumber": 54,
+	"endColumn": 37,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.stack[0].buf undefined (type stackFrame has no field or method buf)",
+	"source": "compiler",
+	"startLineNumber": 58,
+	"startColumn": 20,
+	"endLineNumber": 58,
+	"endColumn": 23,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.Encode already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:106:21",
+	"source": "compiler",
+	"startLineNumber": 61,
+	"startColumn": 21,
+	"endLineNumber": 61,
+	"endColumn": 27,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.stack[0].buf undefined (type stackFrame has no field or method buf)",
+	"source": "compiler",
+	"startLineNumber": 65,
+	"startColumn": 33,
+	"endLineNumber": 65,
+	"endColumn": 36,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.stack[0].buf undefined (type stackFrame has no field or method buf)",
+	"source": "compiler",
+	"startLineNumber": 66,
+	"startColumn": 23,
+	"endLineNumber": 66,
+	"endColumn": 26,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.TryEncode already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:77:21",
+	"source": "compiler",
+	"startLineNumber": 70,
+	"startColumn": 21,
+	"endLineNumber": 70,
+	"endColumn": 30,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.stack[0].buf undefined (type stackFrame has no field or method buf)",
+	"source": "compiler",
+	"startLineNumber": 74,
+	"startColumn": 27,
+	"endLineNumber": 74,
+	"endColumn": 30,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "w.stack[0].buf undefined (type stackFrame has no field or method buf)",
+	"source": "compiler",
+	"startLineNumber": 77,
+	"startColumn": 28,
+	"endLineNumber": 77,
+	"endColumn": 31,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.PushSequence already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:481:21",
+	"source": "compiler",
+	"startLineNumber": 83,
+	"startColumn": 21,
+	"endLineNumber": 83,
+	"endColumn": 33,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "IncompatibleAssign",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "IncompatibleAssign"
+		}
+	},
+	"severity": 8,
+	"message": "cannot use &writerFrame{…} (value of type *writerFrame) as stackFrame value in argument to append",
+	"source": "compiler",
+	"startLineNumber": 88,
+	"startColumn": 28,
+	"endLineNumber": 88,
+	"endColumn": 73,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.PopSequence already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:486:21",
+	"source": "compiler",
+	"startLineNumber": 92,
+	"startColumn": 21,
+	"endLineNumber": 92,
+	"endColumn": 32,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.kind undefined (type stackFrame has no field or method kind)",
+	"source": "compiler",
+	"startLineNumber": 97,
+	"startColumn": 9,
+	"endLineNumber": 97,
+	"endColumn": 13,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.tag undefined (type stackFrame has no field or method tag, but does have field Tag)",
+	"source": "compiler",
+	"startLineNumber": 101,
+	"startColumn": 18,
+	"endLineNumber": 101,
+	"endColumn": 21,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.tag undefined (type stackFrame has no field or method tag, but does have field Tag)",
+	"source": "compiler",
+	"startLineNumber": 105,
+	"startColumn": 25,
+	"endLineNumber": 105,
+	"endColumn": 28,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.tag undefined (type stackFrame has no field or method tag, but does have field Tag)",
+	"source": "compiler",
+	"startLineNumber": 106,
+	"startColumn": 76,
+	"endLineNumber": 106,
+	"endColumn": 79,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.tag undefined (type stackFrame has no field or method tag, but does have field Tag)",
+	"source": "compiler",
+	"startLineNumber": 111,
+	"startColumn": 41,
+	"endLineNumber": 111,
+	"endColumn": 44,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.buf undefined (type stackFrame has no field or method buf)",
+	"source": "compiler",
+	"startLineNumber": 111,
+	"startColumn": 50,
+	"endLineNumber": 111,
+	"endColumn": 53,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.PushSetOf already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:490:21",
+	"source": "compiler",
+	"startLineNumber": 114,
+	"startColumn": 21,
+	"endLineNumber": 114,
+	"endColumn": 30,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "IncompatibleAssign",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "IncompatibleAssign"
+		}
+	},
+	"severity": 8,
+	"message": "cannot use &writerFrame{…} (value of type *writerFrame) as stackFrame value in argument to append",
+	"source": "compiler",
+	"startLineNumber": 119,
+	"startColumn": 28,
+	"endLineNumber": 119,
+	"endColumn": 70,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.PopSetOf already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:494:21",
+	"source": "compiler",
+	"startLineNumber": 123,
+	"startColumn": 21,
+	"endLineNumber": 123,
+	"endColumn": 29,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.kind undefined (type stackFrame has no field or method kind)",
+	"source": "compiler",
+	"startLineNumber": 128,
+	"startColumn": 9,
+	"endLineNumber": 128,
+	"endColumn": 13,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.tag undefined (type stackFrame has no field or method tag, but does have field Tag)",
+	"source": "compiler",
+	"startLineNumber": 132,
+	"startColumn": 18,
+	"endLineNumber": 132,
+	"endColumn": 21,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.tag undefined (type stackFrame has no field or method tag, but does have field Tag)",
+	"source": "compiler",
+	"startLineNumber": 136,
+	"startColumn": 25,
+	"endLineNumber": 136,
+	"endColumn": 28,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.tag undefined (type stackFrame has no field or method tag, but does have field Tag)",
+	"source": "compiler",
+	"startLineNumber": 137,
+	"startColumn": 74,
+	"endLineNumber": 137,
+	"endColumn": 77,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.elements undefined (type stackFrame has no field or method elements)",
+	"source": "compiler",
+	"startLineNumber": 142,
+	"startColumn": 18,
+	"endLineNumber": 142,
+	"endColumn": 26,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.elements undefined (type stackFrame has no field or method elements)",
+	"source": "compiler",
+	"startLineNumber": 143,
+	"startColumn": 29,
+	"endLineNumber": 143,
+	"endColumn": 37,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.elements undefined (type stackFrame has no field or method elements)",
+	"source": "compiler",
+	"startLineNumber": 143,
+	"startColumn": 46,
+	"endLineNumber": 143,
+	"endColumn": 54,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.elements undefined (type stackFrame has no field or method elements)",
+	"source": "compiler",
+	"startLineNumber": 148,
+	"startColumn": 25,
+	"endLineNumber": 148,
+	"endColumn": 33,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "top.tag undefined (type stackFrame has no field or method tag, but does have field Tag)",
+	"source": "compiler",
+	"startLineNumber": 153,
+	"startColumn": 41,
+	"endLineNumber": 153,
+	"endColumn": 44,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "cur.kind undefined (type stackFrame has no field or method kind)",
+	"source": "compiler",
+	"startLineNumber": 171,
+	"startColumn": 9,
+	"endLineNumber": 171,
+	"endColumn": 13,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "cur.elements undefined (type stackFrame has no field or method elements)",
+	"source": "compiler",
+	"startLineNumber": 175,
+	"startColumn": 7,
+	"endLineNumber": 175,
+	"endColumn": 15,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "cur.elements undefined (type stackFrame has no field or method elements)",
+	"source": "compiler",
+	"startLineNumber": 175,
+	"startColumn": 29,
+	"endLineNumber": 175,
+	"endColumn": 37,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "cur.buf undefined (type stackFrame has no field or method buf)",
+	"source": "compiler",
+	"startLineNumber": 178,
+	"startColumn": 6,
+	"endLineNumber": 178,
+	"endColumn": 9,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteOctetString already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_octet_string.go:5:21",
+	"source": "compiler",
+	"startLineNumber": 198,
+	"startColumn": 21,
+	"endLineNumber": 198,
+	"endColumn": 37,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteUTF8String already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_text.go:38:21",
+	"source": "compiler",
+	"startLineNumber": 212,
+	"startColumn": 21,
+	"endLineNumber": 212,
+	"endColumn": 36,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteBitString already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_bit_string.go:12:21",
+	"source": "compiler",
+	"startLineNumber": 254,
+	"startColumn": 21,
+	"endLineNumber": 254,
+	"endColumn": 35,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteObjectIdentifier already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_oid.go:15:21",
+	"source": "compiler",
+	"startLineNumber": 276,
+	"startColumn": 21,
+	"endLineNumber": 276,
+	"endColumn": 42,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteEncodedValue already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer.go:289:21",
+	"source": "compiler",
+	"startLineNumber": 294,
+	"startColumn": 21,
+	"endLineNumber": 294,
+	"endColumn": 38,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "a.Class undefined (type Asn1Tag has no field or method Class)",
+	"source": "compiler",
+	"startLineNumber": 305,
+	"startColumn": 11,
+	"endLineNumber": 305,
+	"endColumn": 16,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "b.Class undefined (type Asn1Tag has no field or method Class)",
+	"source": "compiler",
+	"startLineNumber": 305,
+	"startColumn": 22,
+	"endLineNumber": 305,
+	"endColumn": 27,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "a.Value undefined (type Asn1Tag has no field or method Value)",
+	"source": "compiler",
+	"startLineNumber": 305,
+	"startColumn": 33,
+	"endLineNumber": 305,
+	"endColumn": 38,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "b.Value undefined (type Asn1Tag has no field or method Value)",
+	"source": "compiler",
+	"startLineNumber": 305,
+	"startColumn": 44,
+	"endLineNumber": 305,
+	"endColumn": 49,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "a.Constructed undefined (type Asn1Tag has no field or method Constructed)",
+	"source": "compiler",
+	"startLineNumber": 305,
+	"startColumn": 55,
+	"endLineNumber": 305,
+	"endColumn": 66,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "b.Constructed undefined (type Asn1Tag has no field or method Constructed)",
+	"source": "compiler",
+	"startLineNumber": 305,
+	"startColumn": 72,
+	"endLineNumber": 305,
+	"endColumn": 83,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "tag.Value undefined (type Asn1Tag has no field or method Value)",
+	"source": "compiler",
+	"startLineNumber": 327,
+	"startColumn": 9,
+	"endLineNumber": 327,
+	"endColumn": 14,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "tag.Class undefined (type Asn1Tag has no field or method Class)",
+	"source": "compiler",
+	"startLineNumber": 331,
+	"startColumn": 18,
+	"endLineNumber": 331,
+	"endColumn": 23,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "tag.Constructed undefined (type Asn1Tag has no field or method Constructed)",
+	"source": "compiler",
+	"startLineNumber": 333,
+	"startColumn": 9,
+	"endLineNumber": 333,
+	"endColumn": 20,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "tag.Value undefined (type Asn1Tag has no field or method Value)",
+	"source": "compiler",
+	"startLineNumber": 338,
+	"startColumn": 9,
+	"endLineNumber": 338,
+	"endColumn": 14,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "tag.Value undefined (type Asn1Tag has no field or method Value)",
+	"source": "compiler",
+	"startLineNumber": 339,
+	"startColumn": 37,
+	"endLineNumber": 339,
+	"endColumn": 42,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "MissingFieldOrMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "MissingFieldOrMethod"
+		}
+	},
+	"severity": 8,
+	"message": "tag.Value undefined (type Asn1Tag has no field or method Value)",
+	"source": "compiler",
+	"startLineNumber": 344,
+	"startColumn": 11,
+	"endLineNumber": 344,
+	"endColumn": 16,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer_enumerated_numeric.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteEnumerated already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_enumerated.go:9:21",
+	"source": "compiler",
+	"startLineNumber": 6,
+	"startColumn": 21,
+	"endLineNumber": 6,
+	"endColumn": 36,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer_integer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteInteger already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_integer.go:8:21",
+	"source": "compiler",
+	"startLineNumber": 9,
+	"startColumn": 21,
+	"endLineNumber": 9,
+	"endColumn": 33,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer_integer.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteBigInteger already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_integer.go:25:21",
+	"source": "compiler",
+	"startLineNumber": 15,
+	"startColumn": 21,
+	"endLineNumber": 15,
+	"endColumn": 36,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer_octetstring.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteOctetString already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_octet_string.go:5:21",
+	"source": "compiler",
+	"startLineNumber": 3,
+	"startColumn": 21,
+	"endLineNumber": 3,
+	"endColumn": 37,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer_strings.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteIA5String already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_text.go:10:21",
+	"source": "compiler",
+	"startLineNumber": 4,
+	"startColumn": 21,
+	"endLineNumber": 4,
+	"endColumn": 35,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer_strings.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WritePrintableString already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_text.go:24:21",
+	"source": "compiler",
+	"startLineNumber": 21,
+	"startColumn": 21,
+	"endLineNumber": 21,
+	"endColumn": 41,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+},{
+	"resource": "/f:/Data/Source/Repos/golang/cmscmc/asn1/writer_strings.go",
+	"owner": "_generated_diagnostic_collection_name_#2",
+	"code": {
+		"value": "DuplicateMethod",
+		"target": {
+			"$mid": 1,
+			"path": "/golang.org/x/tools/internal/typesinternal",
+			"scheme": "https",
+			"authority": "pkg.go.dev",
+			"fragment": "DuplicateMethod"
+		}
+	},
+	"severity": 8,
+	"message": "method AsnWriter.WriteBMPString already declared at F:\\Data\\Source\\Repos\\golang\\cmscmc\\asn1\\asn_writer_text.go:51:21",
+	"source": "compiler",
+	"startLineNumber": 38,
+	"startColumn": 21,
+	"endLineNumber": 38,
+	"endColumn": 35,
+	"modelVersionId": 7,
+	"origin": "extHost1"
+}]
